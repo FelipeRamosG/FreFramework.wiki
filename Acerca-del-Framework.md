@@ -3,7 +3,6 @@
 La plantilla contiene varios contenedores de Estado prefabricados para la inicialización de aplicaciones, la recuperación de datos de entrada, su tratamiento y el cierre de la transacción. Todos estos Estados están conectados a través de múltiples Transiciones que cubren casi cualquier necesidad en un escenario de automatización estándar. También hay múltiples **flujos de trabajo invocados**, cada uno de los cuales gestiona aspectos concretos del proyecto.
 
 
-![](https://drive.google.com/file/d/1z-k-lXiamOHkXJs6EzH2X9TDjFXhgK0b/view?usp=sharing)
 ![ReFramewokr.png](/.attachments/ReFramewokr-18fd0729-f13b-4f0b-9bab-16e830cda780.png )
 
 

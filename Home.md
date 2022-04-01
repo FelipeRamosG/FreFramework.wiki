@@ -4,7 +4,6 @@ La plantilla contiene varios contenedores de Estado prefabricados para la inicia
 
 
 ![](https://fritzgg.com.mx/assets/WikiImages/ReFramewokr.png)
-![ReFramewokr.png](/.attachments/ReFramewokr-18fd0729-f13b-4f0b-9bab-16e830cda780.png )
 
 
 La plantilla está disponible tanto para proyectos **VB** como **C#**. Además, es compatible con Carpetas modernas en Orchestrator.
@@ -27,35 +26,39 @@ Una vez procesados todos los registros dentro de la hoja de cálculo, el bot fin
 
 Viendolo desde un modo ***diagrama de flujo***:
 
-![Flow.png](/.attachments/Flow-e4741fea-13b7-4ff9-80c1-c07ef1144342.png =700x)
 
-#Caracteristicas del Framework
-##Configuración
+
+<img src="https://fritzgg.com.mx/assets/WikiImages/Flow.png" width="700">
+
+# Caracteristicas del Framework
+## Configuración
 En muchos procesos, es común tener ciertas configuraciones y valores de configuración que se leen durante la fase de inicialización. Entre los ejemplos de configuración se incluyen las direcciones URL para acceder a aplicaciones web, nombres de cola de Orchestrator y mensajes de registro predeterminados.
 
 REFramework realiza un seguimiento de estos datos leyéndolos desde un archivo de configuración (Config.xlsx) y almacenándolos en un objeto Diccionario (config.) que se comparte entre los diferentes estados. Esto ofrece una manera fácil de mantener los proyectos cambiando los valores en el archivo de configuración en lugar de modificar los flujos de trabajo directamente.
 
 
-##Notificación constante del estado de ejecución
+## Notificación constante del estado de ejecución
 
 Una de las caracterizticas de REFramework, es que te permite mantenerte informado (a un nivel técnico) el estado de ejecución de tu bot, esto habilitando los correos por defecto que envía el REFramewor, adjuntando un pequeño log:
  - Al iniciar su ejecución
-![Starts.png](/.attachments/Starts-17d8a6f0-9e39-4067-9f09-6fa15f6220eb.png =300x)
+<img src="https://fritzgg.com.mx/assets/WikiImages/Starts.png" width="300">
+
  - Al encontrar algun error de sistema/negocio
-![Error.png](/.attachments/Error-3a11730f-0229-4e27-9b19-8a0b006d3893.png =300x)
+<img src="https://fritzgg.com.mx/assets/WikiImages/Error.png" width="300">
+
  - Al finalizar su ejecución
-![Notification Mail.png](/.attachments/Notification%20Mail-c58d47e0-303f-42e5-b9a1-b9271e4ea6c2.png =300x)
+<img src="https://fritzgg.com.mx/assets/WikiImages/Notification Mail.png" width="300">
 
 
 
 
-##Registro
+## Registro
 Otra característica eficaz de REFramework es el mecanismo de registro integrado. La mayoría de los flujos de trabajo que componen el marco usan actividades "Log Message" que generan detalles de lo que está sucediendo en cada paso de la ejecución.
 
 Esto se puede utilizar no solo para encontrar problemas y ayudar en el proceso de depuración, sino también para crear visualizaciones e informes sobre la ejecución del proceso (por ejemplo, cuántas facturas se procesan cada día, cuántos errores se producen y cuáles son las principales causas de los errores) y sobre el propio proceso (por ejemplo, cuál es el valor agregado de todos los informes procesados en un mes).
 
 
-##Excepción empresarial y de aplicación
+## Excepción empresarial y de aplicación
 
 Durante la ejecución de la mayoría de los procesos, puede haber situaciones que no forman parte del flujo de ejecución normal y que necesitan ser abordadas para lograr una automatización más robusta.
 
